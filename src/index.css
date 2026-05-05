@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter", "Helvetica Neue", Arial, sans-serif;
+  
+  --color-brand-dark: #0F172A;
+  --color-brand-slate: #1E293B;
+  --color-brand-rose: #E11D48;
+  --color-brand-border: #E2E8F0;
+  --color-brand-subtle: #94A3B8;
+  --color-brand-bg: #F8FAFC;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-slate;
+    font-family: var(--font-sans);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight text-brand-dark;
+  }
+}
+
+.uud-badge {
+  @apply inline-block px-2 py-0.5 text-[10px] bg-[#FEF2F2] text-[#991B1B] border border-[#FCA5A5] rounded font-bold uppercase tracking-wide;
+}
+
+.card-shadow {
+  @apply shadow-[0_4px_6px_-1px_rgba(0,0,0,0.1)] border border-brand-border rounded-lg bg-white overflow-hidden;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
